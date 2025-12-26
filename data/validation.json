@@ -1,0 +1,57 @@
+[
+    {"sentence": "Grass is green.", "label": "logical"},
+    {"sentence": "Grass is made of metal.", "label": "illogical"},
+    {"sentence": "Elephants are mammals.", "label": "logical"},
+    {"sentence": "Elephants are insects.", "label": "illogical"},
+    {"sentence": "Ice is frozen water.", "label": "logical"},
+    {"sentence": "Ice is hot lava.", "label": "illogical"},
+    {"sentence": "Bicycles have wheels.", "label": "logical"},
+    {"sentence": "Bicycles have wings.", "label": "illogical"},
+    {"sentence": "Bread is food.", "label": "logical"},
+    {"sentence": "Bread is a planet.", "label": "illogical"},
+    {"sentence": "Rain falls from clouds.", "label": "logical"},
+    {"sentence": "Rain falls from tables.", "label": "illogical"},
+    {"sentence": "Flowers need sunlight.", "label": "logical"},
+    {"sentence": "Flowers eat metal.", "label": "illogical"},
+    {"sentence": "Mountains are tall.", "label": "logical"},
+    {"sentence": "Mountains are liquid.", "label": "illogical"},
+    {"sentence": "Computers process data.", "label": "logical"},
+    {"sentence": "Computers eat breakfast.", "label": "illogical"},
+    {"sentence": "Doctors treat patients.", "label": "logical"},
+    {"sentence": "Doctors are made of cheese.", "label": "illogical"},
+
+    {"sentence": "Thanksgiving is in November.", "label": "logical"},
+    {"sentence": "Thanksgiving is in July.", "label": "illogical"},
+    {"sentence": "New Year is in January.", "label": "logical"},
+    {"sentence": "New Year is in August.", "label": "illogical"},
+
+    {"sentence": "Lions roar.", "label": "logical"},
+    {"sentence": "Lions chirp.", "label": "illogical"},
+    {"sentence": "Snakes slither.", "label": "logical"},
+    {"sentence": "Snakes gallop.", "label": "illogical"},
+
+    {"sentence": "Lemons are sour.", "label": "logical"},
+    {"sentence": "Lemons are sweet.", "label": "illogical"},
+    {"sentence": "Sugar is sweet.", "label": "logical"},
+    {"sentence": "Sugar is salty.", "label": "illogical"},
+
+    {"sentence": "The sun rises in the east.", "label": "logical"},
+    {"sentence": "The sun rises in the north.", "label": "illogical"},
+    {"sentence": "Stars shine at night.", "label": "logical"},
+    {"sentence": "Stars are underground.", "label": "illogical"},
+
+    {"sentence": "Babies need milk.", "label": "logical"},
+    {"sentence": "Babies drive cars.", "label": "illogical"},
+    {"sentence": "Birds have feathers.", "label": "logical"},
+    {"sentence": "Birds have scales.", "label": "illogical"},
+
+    {"sentence": "Winter is cold.", "label": "logical"},
+    {"sentence": "Winter is the hottest season.", "label": "illogical"},
+    {"sentence": "Summer is warm.", "label": "logical"},
+    {"sentence": "Summer has snow everywhere.", "label": "illogical"},
+
+    {"sentence": "Airplanes can fly.", "label": "logical"},
+    {"sentence": "Airplanes swim underwater.", "label": "illogical"},
+    {"sentence": "Submarines go underwater.", "label": "logical"},
+    {"sentence": "Submarines fly in space.", "label": "illogical"}
+]
